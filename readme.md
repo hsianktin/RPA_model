@@ -18,6 +18,12 @@ it using the Julia programming language.
 For a complete description of our model, please refer to our paper 
 or the [simulation_method](simulation_method.pdf).
 
+A reduced Markov and hydrodynamic description of these RPA dynamics, including
+diffusion, mode switching, and multisegment exchange, is published in
+Xiangting Li and Tom Chou, *J. Chem. Phys.* **165**, 234108 (2026),
+<https://doi.org/10.1063/5.0358810>. The corresponding code is at
+[hsianktin/rpa-dynamics](https://github.com/hsianktin/rpa-dynamics).
+
 
 Our simulation results show that our model can accurately capture the
 behavior of RPA molecules on ssDNA, and can provide insights into the
@@ -170,3 +176,15 @@ The default `simu_label` for `auto_summarize.jl` is `fitted`.
   publisher={Nature Publishing Group}
 }
 ```
+
+## Follow-up work
+
+The reduced fast-diffusion model and its application to RPA kinetics are
+described in:
+
+> Xiangting Li and Tom Chou, “Exclusion and internal structure in the
+> association/dissociation kinetics of DNA-binding proteins in the fast
+> diffusion limit,” *The Journal of Chemical Physics* **165**, 234108 (2026).
+> <https://doi.org/10.1063/5.0358810>
+
+Code: <https://github.com/hsianktin/rpa-dynamics>.
